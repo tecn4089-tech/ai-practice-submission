@@ -1,0 +1,50 @@
+[
+  {
+    "city": "Berlin",
+    "country": "Germany",
+    "latitude": 52.5244,
+    "longitude": 13.4105,
+    "current_temperature_c": 18.4,
+    "current_humidity_percent": 58,
+    "current_wind_kmh": 11.2,
+    "current_weather": "переменная облачность",
+    "avg_max_temperature_c": 22.1,
+    "avg_min_temperature_c": 12.7,
+    "total_precipitation_mm": 3.4,
+    "rainy_days": 2,
+    "comfort_score": 95,
+    "status": "ok"
+  },
+  {
+    "city": "Moscow",
+    "country": "Russia",
+    "latitude": 55.7522,
+    "longitude": 37.6156,
+    "current_temperature_c": 15.2,
+    "current_humidity_percent": 66,
+    "current_wind_kmh": 14.0,
+    "current_weather": "пасмурно",
+    "avg_max_temperature_c": 18.3,
+    "avg_min_temperature_c": 9.1,
+    "total_precipitation_mm": 8.6,
+    "rainy_days": 4,
+    "comfort_score": 86,
+    "status": "ok"
+  },
+  {
+    "city": "Irkutsk",
+    "country": "Russia",
+    "latitude": 52.2978,
+    "longitude": 104.2964,
+    "current_temperature_c": 10.8,
+    "current_humidity_percent": 71,
+    "current_wind_kmh": 9.5,
+    "current_weather": "слабый дождь",
+    "avg_max_temperature_c": 14.9,
+    "avg_min_temperature_c": 5.3,
+    "total_precipitation_mm": 12.2,
+    "rainy_days": 5,
+    "comfort_score": 72,
+    "status": "ok"
+  }
+]

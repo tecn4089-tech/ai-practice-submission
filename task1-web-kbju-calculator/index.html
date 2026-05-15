@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Калькулятор КБЖУ</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Веб-утилита</p>
+        <h1>Калькулятор КБЖУ и воды</h1>
+        <p class="hero__text">
+          Рассчитывает базовый обмен, дневную норму калорий, белки, жиры, углеводы и ориентир по воде.
+          Подходит как практичная учебная утилита с валидацией и сохранением последнего расчёта.
+        </p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <form class="card form" id="calculatorForm" novalidate>
+        <h2>Данные для расчёта</h2>
+
+        <div class="field-group">
+          <label for="gender">Пол</label>
+          <select id="gender" name="gender" required>
+            <option value="male">Мужской</option>
+            <option value="female">Женский</option>
+          </select>
+        </div>
+
+        <div class="two-columns">
+          <div class="field-group">
+            <label for="age">Возраст</label>
+            <input id="age" name="age" type="number" min="14" max="90" value="22" required />
+            <span class="error" data-error-for="age"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="height">Рост, см</label>
+            <input id="height" name="height" type="number" min="120" max="230" value="178" required />
+            <span class="error" data-error-for="height"></span>
+          </div>
+        </div>
+
+        <div class="two-columns">
+          <div class="field-group">
+            <label for="weight">Вес, кг</label>
+            <input id="weight" name="weight" type="number" min="35" max="250" step="0.1" value="94.3" required />
+            <span class="error" data-error-for="weight"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="activity">Активность</label>
+            <select id="activity" name="activity" required>
+              <option value="1.2">Минимальная</option>
+              <option value="1.375" selected>Лёгкая: 1–3 тренировки/нед.</option>
+              <option value="1.55">Средняя: 3–5 тренировок/нед.</option>
+              <option value="1.725">Высокая</option>
+              <option value="1.9">Очень высокая</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="goal">Цель</label>
+          <select id="goal" name="goal" required>
+            <option value="cut_slow" selected>Похудение мягко: −15%</option>
+            <option value="cut_fast">Похудение быстрее: −25%</option>
+            <option value="maintain">Поддержание веса</option>
+            <option value="gain">Набор: +10%</option>
+          </select>
+        </div>
+
+        <button type="submit">Рассчитать</button>
+        <button class="secondary" type="button" id="resetButton">Сбросить</button>
+      </form>
+
+      <section class="card result" aria-live="polite">
+        <h2>Результат</h2>
+        <div id="resultPlaceholder" class="placeholder">
+          Заполни форму и нажми «Рассчитать».
+        </div>
+        <div id="resultContent" class="result-content hidden"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
